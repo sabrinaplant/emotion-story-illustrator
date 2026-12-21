@@ -1,0 +1,14 @@
+datasets
+transformers
+torch
+pandas
+numpy
+matplotlib
+tqdm
+diffusers
+accelerate
+sentencepiece
+moviepy<2.0
+soundfile
+gTTS
+Pillow
