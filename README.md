@@ -2,6 +2,17 @@
 
 A data-driven tool that finds which emotions are missing from children's stories, then generates illustrated, narrated story videos that focus on those emotions, using colour psychology to help children with learning differences recognise how a character feels.
 
+![Emotional representation gap in children's stories](images/emotion_gap.png)
+*How far each emotion is from a balanced share in 10,000 children's stories: joy is heavily overrepresented, and anger is the most underrepresented.*
+
+<p align="center">
+  <img src="examples/frame_0.png" width="22%" alt="Story frame 1">
+  <img src="examples/frame_1.png" width="22%" alt="Story frame 2">
+  <img src="examples/frame_2.png" width="22%" alt="Story frame 3">
+  <img src="examples/frame_3.png" width="22%" alt="Story frame 4">
+</p>
+<p align="center"><em>Illustrated scenes generated for a story about anger.</em></p>
+
 ## Why this project matters
 
 Children learn to understand their feelings partly through the stories they read, but those stories don't cover all emotions equally. Analysing 10,000 stories from the TinyStories dataset showed that **joy appears in 27.3%** of stories, almost double a balanced share, while **anger appears in only 5.7%**, making it the most underrepresented emotion. Anger is a normal part of growing up, and children who find it hard to manage, including many with ADHD, have very few stories that show it being handled in a healthy way. This project uses that finding to generate new stories for the emotions children see least, with pictures and narration so that children who can't yet read independently, or who struggle to pick up emotional cues from text, can still follow along.
